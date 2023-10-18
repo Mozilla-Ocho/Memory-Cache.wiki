@@ -1,0 +1,1 @@
+The current state of Memory Cache requires a modification to Firefox. 
