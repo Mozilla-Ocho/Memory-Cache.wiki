@@ -3,7 +3,7 @@ Memory Cache is the working name for a set of projects and tools that enable you
 ## **Components of Memory Cache:**
 
 * MemoryCacheExt (Firefox Extension) - captures content from a browser extension that saves it into a symlinked folder to privateGPT
-* Custom Firefox capabilities (Firefox source code) - `ext-tabs.js' modification adds the capability for the `tabs.saveAsPDF` API to run in `silentMode` to reduce friction of saving content from the browser. 
+* Custom Firefox capabilities (Firefox source code) - `ext-tabs.js` modification adds the capability for the `tabs.saveAsPDF` API to run in `silentMode` to reduce friction of saving content from the browser. 
 * privateGPT - an open source project that includes an `ingest.py` script that allows for search-augmented retrieval capabilities by taking in new documents and files   
 
 ## **Hardware**
