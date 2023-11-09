@@ -1,8 +1,8 @@
 This page will document explorations into running Memory Cache on different hardware and software configurations as we explore various local AI models and projects
 
-**"Ori" - Liv's personal desktop specs**
+## **"Ori" - Liv's personal desktop specs**
 
-_Tested; queries responded to in around one minute_
+_Tested; queries responded to in around one minute on CPU_
 
 * GPU: Nvidia 3080 Ti 
 * Motherboard: ASUSTek Prime z370-A
@@ -10,9 +10,9 @@ _Tested; queries responded to in around one minute_
 * Processor: Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz
 * Storage: 2TB SSD 
 
-**"Lady 3Jane" - Liv's AI Workstation specs**
+## **"Lady 3Jane" - Liv's AI Workstation specs**
 
-_Untested; Currently waiting on final parts to arrive_
+_Untested; Built but need to install OS (Ubuntu -> Substrate)_
 
 * GPU: 2x Nvidia 4090
 * CPU: Intel Core i7-13700K 3.4 Ghz 16-core
