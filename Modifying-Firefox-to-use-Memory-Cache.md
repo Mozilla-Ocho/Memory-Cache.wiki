@@ -2,7 +2,7 @@ The current state of Memory Cache requires a modification to Firefox. I did this
 
 ## **What we're doing**
 
-If the `printerSettings.silentMode` parameter is set to true when calling `saveAsPDF`, we are bypassing opening up the file browser and asking the user to input a name and location for the file. This allows the extension to specify the subdirectory in the Downloads path, and then we use the print service to save there. 
+If the `pageSettings.silentMode` parameter is set to true when calling `saveAsPDF`, we are bypassing opening up the file browser and asking the user to input a name and location for the file. This allows the extension to specify the subdirectory in the Downloads path, and then we use the print service to save there. 
 
 ## **But why?**
 
@@ -16,7 +16,7 @@ There's another API (`downloads.download()`) that essentially performs this task
 
 1. Follow the instructions from [Mozilla Central](https://firefox-source-docs.mozilla.org/setup/index.html) to acquire a copy of the Firefox source code and build it. I'm using Ubuntu as my primary operating system, but you can build Firefox on Windows and MacOS. 
 
-2. Modify `tabs.json` to add a new property in the `printerSettings` JSON properties: 
+2. Modify `tabs.json` to add a new property in the `pageSettings` JSON properties: 
 
 ```javascript
  "silentMode" : {
@@ -213,4 +213,4 @@ For me, this was at line 408 after the property `footerRight` was declared.
           }
         }
 ```
-
+Rebuild an incremental build.
