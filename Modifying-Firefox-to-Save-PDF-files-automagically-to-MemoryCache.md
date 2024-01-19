@@ -1,4 +1,4 @@
-The current state of Memory Cache requires a modification to Firefox. I did this by building from source. 
+Modifying Firefox to Save PDF files automagically to MemoryCache by building from source. 
 
 ## **What we're doing**
 
