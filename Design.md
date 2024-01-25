@@ -1,4 +1,4 @@
-Design mockups and thinking for the user experience.
+Design mockups and early ideation for a user experience
 
 ### Browser Extension
 
