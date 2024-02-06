@@ -27,7 +27,7 @@ There's another API (`downloads.download()`) that essentially performs this task
 ```
 For me, this was at line 408 after the property `footerRight` was declared. 
 
-3. Modify `ext-tabs.js`, replacing the code for the `saveAsPDF` API with the code that follows: 
+3. Modify `Parent / ext-tabs.js`, replacing the code for the `saveAsPDF` API with the code that follows: 
 
 ```javascript
  saveAsPDF(pageSettings) {
